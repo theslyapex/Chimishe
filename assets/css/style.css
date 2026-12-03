@@ -94,6 +94,7 @@ img{display:block;max-width:100%}
 .game-card-top{display:flex;justify-content:space-between;align-items:center}
 .game-icon{width:58px;height:58px;border-radius:19px;display:grid;place-items:center;background:#2110e812}
 .game-icon img{width:34px;height:34px;object-fit:contain;filter:brightness(0) saturate(100%) invert(15%) sepia(91%) saturate(4954%) hue-rotate(248deg) brightness(85%)}
+.game-icon-fallback{font-size:30px;line-height:1;display:grid;place-items:center;width:34px;height:34px}
 .game-card-featured .game-icon{background:#ffffff1c}
 .game-card-featured .game-icon img{filter:brightness(0) invert(1)}
 .game-tag{font-size:10px;color:var(--blue);background:#2110e812;padding:6px 12px;border-radius:999px}
