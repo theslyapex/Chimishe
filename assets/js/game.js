@@ -5,6 +5,9 @@
  const params=new URLSearchParams(location.search);
  const dailyMode=params.get('daily')==='1';
  const dateKey=date=>[date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');
+ const faNumber=value=>new Intl.NumberFormat('fa-IR').format(value);
+ const iconImg=(name)=>'<img class="ui-icon" src="https://img.icons8.com/ios7/48/'+name+'.png" width="18" height="18" alt="" aria-hidden="true">';
+ const safeParam=(key,max=180)=>String(params.get(key)||'').slice(0,max);
  function completeDailyChallenge(){
   if(!dailyMode)return;
   try{
@@ -40,12 +43,15 @@
   const description=result?.description||(game.type==='poll'?'این انتخاب توئه. برای دیدن نتیجه واقعی رأی کاربران، باید رأی‌گیری آنلاین به سرور متصل بشه.':`از ${game.questions.length} سؤال، ${correct} پاسخ درست دادی.`);
   const explanations=game.questions.map((q,i)=>q.explanation?`<div class="result-explain"><b>نکته:</b> ${esc(q.explanation)}</div>`:'').join('');
   completeDailyChallenge();
-  root.innerHTML=`<div class="result-mark">✦</div><span class="eyebrow">نتیجه بازی تو</span><h1>${esc(heading)}</h1>${game.type==='knowledge'? `<div class="result-score">${correct} / ${game.questions.length}</div>`:''}<p class="result-copy">${esc(description)}</p>${explanations}<div class="share-actions"><button class="btn btn-primary" id="share-result">اشتراک‌گذاری نتیجه ↗</button><button class="btn secondary-btn" id="retry">دوباره بازی می‌کنم</button></div>`;
+  const shownScore=game.type==='personality'?score:correct;const shownMax=game.type==='personality'?max:game.questions.length;const percent=Math.round(shownScore/Math.max(1,shownMax)*100);
+  root.innerHTML=`<div class="result-mark"><img class="ui-icon" src="https://img.icons8.com/ios7/48/trophy--v1.png" width="34" height="34" alt=""></div><span class="eyebrow">نتیجه بازی تو</span><h1>${esc(heading)}</h1><div class="result-highlight"><span>امتیاز تو</span><strong>${faNumber(shownScore)} از ${faNumber(shownMax)}</strong><div class="result-meter"><span style="width:${percent}%"></span></div><small>${faNumber(percent)}٪ عملکرد</small></div><p class="result-copy">${esc(description)}</p>${explanations}<div class="share-actions"><button class="btn btn-primary" id="share-result"><img class="ui-icon" src="https://img.icons8.com/ios7/48/share.png" width="18" height="18" alt=""> اشتراک‌گذاری نتیجه</button><button class="btn secondary-btn" id="copy-result-link"><img class="ui-icon" src="https://img.icons8.com/ios7/48/copy.png" width="18" height="18" alt=""> کپی لینک نتیجه</button><button class="btn secondary-btn" id="retry"><img class="ui-icon" src="https://img.icons8.com/ios7/48/restart.png" width="18" height="18" alt=""> دوباره بازی می‌کنم</button></div>`;
+  document.getElementById('copy-result-link').onclick=async()=>{const u=new URL(location.href);u.searchParams.set('shared','1');u.searchParams.set('title',heading);u.searchParams.set('desc',description);u.searchParams.set('type',game.type);u.searchParams.set('score',String(shownScore));u.searchParams.set('max',String(shownMax));try{await navigator.clipboard.writeText(u.toString());document.getElementById('copy-result-link').innerHTML=iconImg('copy')+' لینک کپی شد'}catch(_){window.prompt('لینک نتیجه را کپی کن:',u.toString())}};
   document.getElementById('retry').onclick=()=>{index=0;answers=[];renderQuestion()};
   document.getElementById('share-result').onclick=async()=>{
    const shareText=`من توی «${titleFor()}» شرکت کردم و نتیجه‌ام شد: ${heading}؛ تو هم امتحان کن!`;
-   const shareData={title:'چی میشه؟',text:shareText,url:location.href};
-   try{if(navigator.share)await navigator.share(shareData);else if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(shareText+' '+location.href);document.getElementById('share-result').textContent='متن کپی شد ✓'}else window.prompt('این متن رو کپی کن:',shareText+' '+location.href)}catch(e){if(e.name!=='AbortError')window.prompt('لینک بازی:',location.href)}
+   const shareUrl=new URL(location.href);shareUrl.searchParams.set('shared','1');shareUrl.searchParams.set('title',heading);shareUrl.searchParams.set('desc',description);shareUrl.searchParams.set('type',game.type);shareUrl.searchParams.set('score',String(shownScore));shareUrl.searchParams.set('max',String(shownMax));
+   const shareData={title:'چی میشه؟',text:shareText,url:shareUrl.toString()};
+   try{if(navigator.share)await navigator.share(shareData);else if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(shareText+' '+shareUrl.toString());document.getElementById('share-result').innerHTML=iconImg('copy')+' لینک و نتیجه کپی شد'}else window.prompt('این متن رو کپی کن:',shareText+' '+shareUrl.toString())}catch(e){if(e.name!=='AbortError')window.prompt('لینک بازی:',location.href)}
   };
  }
  fetch('/data/games.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{
@@ -53,7 +59,16 @@
   if(!game){root.innerHTML='<div class="error-box"><h1>این بازی پیدا نشد!</h1><a class="text-link" href="/">برگشت به بازی‌ها ←</a></div>';return}
   document.title=game.title+' | چی میشه؟';
   const meta=document.querySelector('meta[name="description"]');if(meta)meta.content=game.description;
-  if(game.type==='poll')renderPoll();else renderQuestion();
+ function renderSharedResult(){
+  const sharedTitle=safeParam('title');const sharedDescription=safeParam('desc',260);const sharedType=safeParam('type',24);
+  const score=Number(params.get('score'));const max=Number(params.get('max'));
+  const summary=sharedType==='poll'?'نتیجه یک انتخاب':(Number.isFinite(score)&&Number.isFinite(max)&&max>0&&score>=0&&score<=max?faNumber(score)+' از '+faNumber(max):'نتیجه بازی');
+  const cleanUrl=new URL(location.href);['shared','title','desc','type','score','max'].forEach(key=>cleanUrl.searchParams.delete(key));
+  root.innerHTML='<div class="shared-result"><div class="shared-result-head">'+iconImg('trophy--v1')+'<span class="eyebrow">نتیجه‌ای که به اشتراک گذاشته شده</span></div><h1>'+esc(sharedTitle||titleFor())+'</h1><div class="shared-score">'+esc(summary)+'</div><p class="result-copy">'+esc(sharedDescription||'این نتیجه از طرف یکی از دوستانت به اشتراک گذاشته شده است.')+'</p><p class="shared-note">این نتیجه توسط فرستنده وارد شده و به‌صورت آنلاین تأیید نشده است.</p><div class="share-actions"><button class="btn btn-primary" id="play-shared">'+iconImg('play--v1')+' منم بازی می‌کنم</button><button class="btn secondary-btn" id="copy-challenge">'+iconImg('copy')+' کپی لینک بازی</button></div></div>';
+  document.getElementById('play-shared').onclick=()=>{history.replaceState({},'',cleanUrl);params.delete('shared');index=0;answers=[];renderQuestion()};
+  document.getElementById('copy-challenge').onclick=async()=>{try{await navigator.clipboard.writeText(cleanUrl.toString());document.getElementById('copy-challenge').innerHTML=iconImg('copy')+' لینک کپی شد'}catch(_){window.prompt('لینک بازی:',cleanUrl.toString())}};
+ }
+  if(params.get('shared')==='1')renderSharedResult();else if(game.type==='poll')renderPoll();else renderQuestion();
  }).catch(()=>{root.innerHTML='<p class="error-box">بارگذاری بازی با مشکل روبه‌رو شد. دوباره تلاش کن.</p>'});
  function renderPoll(){
   const q=game.questions[0];let chosen=null;
