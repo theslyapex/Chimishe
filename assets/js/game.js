@@ -39,13 +39,12 @@
  function startQuizTimer(){
   const seconds=timerSeconds();if(!seconds||timerExpired)return;
   if(timerDeadline===null)timerDeadline=Date.now()+seconds*1000;
-  updateQuizTimer();
-  if(timerInterval===null&&!timerExpired)timerInterval=setInterval(updateQuizTimer,250);
+  if(timerInterval===null&&!timerExpired)timerInterval=setInterval(updateQuizTimer,200);
  }
  function renderQuestion(){
   startQuizTimer();
   const q=game.questions[index];selected=null;
-  root.innerHTML=`<div class="game-meta"><span>${esc(titleFor())}</span><span>سؤال ${index+1} از ${game.questions.length}</span>${timerSeconds()?'<span class="game-timer" role="timer" aria-live="off">'+iconImg('hourglass')+'<span id="timer-value">--:--</span></span>':''}</div>`<div class="progress"><span style="width:${(index/game.questions.length)*100}%"></span></div><h1>${esc(q.question)}</h1><div class="answers">${q.answers.map((a,i)=>`<button class="answer-btn" data-answer="${i}">${esc(a.text)}</button>`).join('')}</div><button class="btn btn-primary game-next" disabled>ادامه ←</button>`;
+  root.innerHTML=`<div class="game-meta"><span>${esc(titleFor())}</span><span>سؤال ${index+1} از ${game.questions.length}</span>${timerSeconds()?'<span class="game-timer" role="timer" aria-live="off">'+iconImg('hourglass')+'<span id="timer-value">--:--</span></span>':''}</div><div class="progress"><span style="width:${(index/game.questions.length)*100}%"></span></div><h1>${esc(q.question)}</h1><div class="answers">${q.answers.map((a,i)=>`<button class="answer-btn" data-answer="${i}">${esc(a.text)}</button>`).join('')}</div><button class="btn btn-primary game-next" disabled>ادامه ←</button>`;
   root.querySelectorAll('[data-answer]').forEach(btn=>btn.addEventListener('click',()=>{
    selected=Number(btn.dataset.answer);root.querySelectorAll('[data-answer]').forEach(b=>b.classList.toggle('selected',b===btn));root.querySelector('.game-next').disabled=false;
   }));
