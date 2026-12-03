@@ -33,3 +33,4 @@
 @keyframes timer-pulse{to{opacity:.68}}
 @media(max-width:600px){.play-wrap{margin:25px auto 55px;padding:0 15px}.game-shell{margin-top:16px;padding:24px 18px;border-radius:21px;min-height:350px}.game-shell h1{font-size:23px;line-height:1.7}.answer-btn{min-height:53px;padding:13px;font-size:12px}.share-actions{display:grid;grid-template-columns:1fr}.share-actions .btn{width:100%}.result-score{font-size:37px}}
 @media(prefers-reduced-motion:reduce){.game-timer.is-urgent{animation:none}.progress span,.answer-btn{transition:none}}
+
