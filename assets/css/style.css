@@ -17,8 +17,6 @@
 .game-icon img{width:28px;height:28px;object-fit:contain}
 .game-card-bottom>span{display:inline-flex;align-items:center;gap:5px}
 .mini-icon{width:14px;height:14px;object-fit:contain;opacity:.72}
-.site-footer a[href*="icons8.com"]{font-size:10px;color:#8792a6}
-.site-footer a[href*="icons8.com"]:hover{color:var(--lime)}
 @media(max-width:700px){.daily-section{align-items:flex-start;flex-wrap:wrap;padding:25px}.daily-copy{flex:1 1 calc(100% - 88px)}.daily-section>.btn{width:100%;margin-top:5px}.daily-meta{gap:8px;flex-direction:column;align-items:flex-start}}
 
 .daily-privacy{display:block;margin-top:8px;color:#62704f;font-size:10px;line-height:1.8}
