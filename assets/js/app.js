@@ -35,7 +35,12 @@
     'risk-style':'https://img.icons8.com/ios/100/theatre-mask.png',
     'curious-facts':'https://img.icons8.com/ios/100/brain.png',
     'brain-quick':'https://img.icons8.com/ios/100/puzzle.png',
-    'hard-choice':'https://img.icons8.com/ios/100/scales.png'
+    'hard-choice':'https://img.icons8.com/ios/100/scales.png',
+    'world-history-arena':'https://img.icons8.com/ios/100/greek-pillar.png',
+    'science-lab':'https://img.icons8.com/ios/100/atom.png',
+    'world-geography-pro':'https://img.icons8.com/ios/100/globe.png',
+    'tech-frontier':'https://img.icons8.com/ios/100/code.png',
+    'logic-detective':'https://img.icons8.com/ios/100/search--v1.png'
   };
   const dateKey = date => [date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');
   const yesterdayKey = () => { const date = new Date(); date.setDate(date.getDate()-1); return dateKey(date); };
@@ -94,7 +99,7 @@
     active = button.dataset.filter;
     render();
   }));
-  fetch('/data/games.json').then(response => {
+  fetch('/data/games.json?v=20261204-games1').then(response => {
     if (!response.ok) throw new Error('content');
     return response.json();
   }).then(data => {
