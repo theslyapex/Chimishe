@@ -925,6 +925,1140 @@
       "duration": 1,
       "type": "math",
       "page": "/pages/games/math-sprint/"
+    },
+    {
+      "id": "wwi-origins",
+      "title": "جنگ جهانی اول: آغاز و جبهه‌ها",
+      "description": "از ترور سارایوو تا نبردهای سنگرها؛ پنج پرسش درباره آغاز جنگ جهانی اول و جبهه‌های آن.",
+      "category": "knowledge",
+      "icon": "🌍",
+      "duration": 3,
+      "type": "knowledge",
+      "timer": {
+        "enabled": true,
+        "seconds": 240
+      },
+      "questions": [
+        {
+          "question": "ترور کدام شخصیت در سارایوو در ژوئن ۱۹۱۴ جرقه بحران منتهی به جنگ جهانی اول شد؟",
+          "answers": [
+            {
+              "text": "نیکلای دوم",
+              "correct": false
+            },
+            {
+              "text": "آرشیدوک فرانتس فردیناند",
+              "correct": true
+            },
+            {
+              "text": "قیصر ویلهلم دوم",
+              "correct": false
+            },
+            {
+              "text": "وودرو ویلسون",
+              "correct": false
+            }
+          ],
+          "explanation": "فرانتس فردیناند، ولیعهد اتریش-مجارستان، در ۲۸ ژوئن ۱۹۱۴ ترور شد."
+        },
+        {
+          "question": "کدام کشور در اوت ۱۹۱۴ از طریق بلژیک به فرانسه حمله کرد؟",
+          "answers": [
+            {
+              "text": "آلمان",
+              "correct": true
+            },
+            {
+              "text": "روسیه",
+              "correct": false
+            },
+            {
+              "text": "عثمانی",
+              "correct": false
+            },
+            {
+              "text": "ایتالیا",
+              "correct": false
+            }
+          ],
+          "explanation": "آلمان برای اجرای طرح شلیفن از خاک بی‌طرف بلژیک عبور کرد."
+        },
+        {
+          "question": "نبرد طولانی و فرسایشی وردن در کدام سال رخ داد؟",
+          "answers": [
+            {
+              "text": "۱۹۱۶",
+              "correct": true
+            },
+            {
+              "text": "۱۹۱۴",
+              "correct": false
+            },
+            {
+              "text": "۱۹۱۵",
+              "correct": false
+            },
+            {
+              "text": "۱۹۱۸",
+              "correct": false
+            }
+          ],
+          "explanation": "نبرد وردن از فوریه تا دسامبر ۱۹۱۶ ادامه یافت و به نماد مقاومت فرانسه تبدیل شد."
+        },
+        {
+          "question": "کدام نبرد دریایی بزرگ در مه ۱۹۱۶ میان ناوگان بریتانیا و آلمان رخ داد؟",
+          "answers": [
+            {
+              "text": "نبرد میدوی",
+              "correct": false
+            },
+            {
+              "text": "نبرد یوتلاند",
+              "correct": true
+            },
+            {
+              "text": "نبرد تسوشیما",
+              "correct": false
+            },
+            {
+              "text": "نبرد ترافالگار",
+              "correct": false
+            }
+          ],
+          "explanation": "نبرد یوتلاند بزرگ‌ترین رویارویی ناوگان‌های اصلی بریتانیا و آلمان در جنگ جهانی اول بود."
+        },
+        {
+          "question": "معاهده برست-لیتوفسک در ۱۹۱۸ کدام کشور را از جنگ خارج کرد؟",
+          "answers": [
+            {
+              "text": "ایالات متحده",
+              "correct": false
+            },
+            {
+              "text": "فرانسه",
+              "correct": false
+            },
+            {
+              "text": "روسیه شوروی",
+              "correct": true
+            },
+            {
+              "text": "بریتانیا",
+              "correct": false
+            }
+          ],
+          "explanation": "حکومت بلشویکی با امضای این پیمان با قدرت‌های مرکز صلح جداگانه کرد."
+        }
+      ],
+      "page": "/pages/games/wwi-origins/"
+    },
+    {
+      "id": "wwi-endgame",
+      "title": "جنگ جهانی اول: پایان و پیامدها",
+      "description": "آتش‌بس، پیمان ورسای، فروپاشی امپراتوری‌ها و پیامدهای جنگ بزرگ را مرور کن.",
+      "category": "knowledge",
+      "icon": "📜",
+      "duration": 3,
+      "type": "knowledge",
+      "timer": {
+        "enabled": true,
+        "seconds": 240
+      },
+      "questions": [
+        {
+          "question": "آتش‌بس پایان‌دهنده نبردهای جنگ جهانی اول در جبهه غربی در چه تاریخی امضا شد؟",
+          "answers": [
+            {
+              "text": "۸ مه ۱۹۱۸",
+              "correct": false
+            },
+            {
+              "text": "۲۸ ژوئن ۱۹۱۹",
+              "correct": false
+            },
+            {
+              "text": "۱۱ نوامبر ۱۹۱۸",
+              "correct": true
+            },
+            {
+              "text": "۱ اوت ۱۹۱۴",
+              "correct": false
+            }
+          ],
+          "explanation": "آتش‌بس در ساعت ۱۱ روز یازدهم ماه یازدهم سال ۱۹۱۸ اجرایی شد."
+        },
+        {
+          "question": "پیمان ورسای در چه سالی امضا شد؟",
+          "answers": [
+            {
+              "text": "۱۹۲۳",
+              "correct": false
+            },
+            {
+              "text": "۱۹۱۹",
+              "correct": true
+            },
+            {
+              "text": "۱۹۲۰",
+              "correct": false
+            },
+            {
+              "text": "۱۹۱۸",
+              "correct": false
+            }
+          ],
+          "explanation": "پیمان ورسای در ۲۸ ژوئن ۱۹۱۹ امضا شد."
+        },
+        {
+          "question": "کدام امپراتوری پس از جنگ جهانی اول فروپاشید؟",
+          "answers": [
+            {
+              "text": "سوئد",
+              "correct": false
+            },
+            {
+              "text": "اتریش-مجارستان",
+              "correct": true
+            },
+            {
+              "text": "پرتغال",
+              "correct": false
+            },
+            {
+              "text": "ژاپن",
+              "correct": false
+            }
+          ],
+          "explanation": "امپراتوری چندملیتی اتریش-مجارستان در پایان جنگ از هم پاشید."
+        },
+        {
+          "question": "جامعه ملل با چه هدف اصلی‌ای تأسیس شد؟",
+          "answers": [
+            {
+              "text": "حفظ صلح و جلوگیری از جنگ‌های آینده",
+              "correct": true
+            },
+            {
+              "text": "مدیریت تجارت اقیانوس آرام",
+              "correct": false
+            },
+            {
+              "text": "تشکیل ارتش واحد اروپا",
+              "correct": false
+            },
+            {
+              "text": "تقسیم مستعمرات آلمان",
+              "correct": false
+            }
+          ],
+          "explanation": "جامعه ملل برای همکاری بین‌المللی و حل مسالمت‌آمیز اختلاف‌ها شکل گرفت."
+        },
+        {
+          "question": "ورود رسمی ایالات متحده به جنگ جهانی اول در چه سالی بود؟",
+          "answers": [
+            {
+              "text": "۱۹۱۸",
+              "correct": false
+            },
+            {
+              "text": "۱۹۱۷",
+              "correct": true
+            },
+            {
+              "text": "۱۹۱۵",
+              "correct": false
+            },
+            {
+              "text": "۱۹۱۴",
+              "correct": false
+            }
+          ],
+          "explanation": "ایالات متحده در آوریل ۱۹۱۷ علیه آلمان وارد جنگ شد."
+        }
+      ],
+      "page": "/pages/games/wwi-endgame/"
+    },
+    {
+      "id": "wwii-europe",
+      "title": "جنگ جهانی دوم: جبهه اروپا",
+      "description": "از حمله به لهستان تا سقوط برلین؛ دانش خودت از جنگ جهانی دوم در اروپا را بسنج.",
+      "category": "knowledge",
+      "icon": "⚔️",
+      "duration": 3,
+      "type": "knowledge",
+      "timer": {
+        "enabled": true,
+        "seconds": 240
+      },
+      "questions": [
+        {
+          "question": "آلمان نازی در چه تاریخی به لهستان حمله کرد؟",
+          "answers": [
+            {
+              "text": "۱ سپتامبر ۱۹۳۹",
+              "correct": true
+            },
+            {
+              "text": "۳ سپتامبر ۱۹۳۹",
+              "correct": false
+            },
+            {
+              "text": "۲۲ ژوئن ۱۹۴۱",
+              "correct": false
+            },
+            {
+              "text": "۷ دسامبر ۱۹۴۱",
+              "correct": false
+            }
+          ],
+          "explanation": "حمله آلمان به لهستان در ۱ سپتامبر ۱۹۳۹ آغاز شد و بریتانیا و فرانسه دو روز بعد اعلان جنگ کردند."
+        },
+        {
+          "question": "عملیات بارباروسا نام رمز حمله آلمان به کدام کشور بود؟",
+          "answers": [
+            {
+              "text": "فرانسه",
+              "correct": false
+            },
+            {
+              "text": "اتحاد شوروی",
+              "correct": true
+            },
+            {
+              "text": "بریتانیا",
+              "correct": false
+            },
+            {
+              "text": "یونان",
+              "correct": false
+            }
+          ],
+          "explanation": "عملیات بارباروسا در ۲۲ ژوئن ۱۹۴۱ با تهاجم گسترده آلمان به شوروی آغاز شد."
+        },
+        {
+          "question": "نبرد استالینگراد عمدتاً در چه بازه‌ای رخ داد؟",
+          "answers": [
+            {
+              "text": "۱۹۳۹ تا ۱۹۴۰",
+              "correct": false
+            },
+            {
+              "text": "۱۹۴۴ تا ۱۹۴۵",
+              "correct": false
+            },
+            {
+              "text": "۱۹۴۰ تا ۱۹۴۱",
+              "correct": false
+            },
+            {
+              "text": "۱۹۴۲ تا ۱۹۴۳",
+              "correct": true
+            }
+          ],
+          "explanation": "ارتش ششم آلمان در فوریه ۱۹۴۳ تسلیم شد و شکست آلمان در این نبرد نقطه عطف جبهه شرق بود."
+        },
+        {
+          "question": "عملیات نرماندی یا D-Day در چه تاریخی آغاز شد؟",
+          "answers": [
+            {
+              "text": "۶ ژوئن ۱۹۴۴",
+              "correct": true
+            },
+            {
+              "text": "۲۰ ژوئیه ۱۹۴۴",
+              "correct": false
+            },
+            {
+              "text": "۸ مه ۱۹۴۵",
+              "correct": false
+            },
+            {
+              "text": "۱ سپتامبر ۱۹۳۹",
+              "correct": false
+            }
+          ],
+          "explanation": "نیروهای متفقین در ۶ ژوئن ۱۹۴۴ در سواحل نرماندی فرانسه پیاده شدند."
+        },
+        {
+          "question": "برلین در پایان جنگ جهانی دوم در اروپا به تصرف کدام نیروها درآمد؟",
+          "answers": [
+            {
+              "text": "ارتش ژاپن",
+              "correct": false
+            },
+            {
+              "text": "نیروهای ایتالیا",
+              "correct": false
+            },
+            {
+              "text": "نیروهای شوروی",
+              "correct": true
+            },
+            {
+              "text": "ارتش اسپانیا",
+              "correct": false
+            }
+          ],
+          "explanation": "ارتش سرخ شوروی در نبرد برلین در بهار ۱۹۴۵ پایتخت آلمان را تصرف کرد."
+        }
+      ],
+      "page": "/pages/games/wwii-europe/"
+    },
+    {
+      "id": "wwii-pacific",
+      "title": "جنگ جهانی دوم: جبهه اقیانوس آرام",
+      "description": "پرل هاربر، میدوی، هیروشیما و پایان جنگ با ژاپن؛ پنج پرسش تاریخی.",
+      "category": "knowledge",
+      "icon": "🚢",
+      "duration": 3,
+      "type": "knowledge",
+      "timer": {
+        "enabled": true,
+        "seconds": 240
+      },
+      "questions": [
+        {
+          "question": "حمله ژاپن به پرل هاربر در چه تاریخی رخ داد؟",
+          "answers": [
+            {
+              "text": "۷ دسامبر ۱۹۴۱",
+              "correct": true
+            },
+            {
+              "text": "۸ مه ۱۹۴۵",
+              "correct": false
+            },
+            {
+              "text": "۲ سپتامبر ۱۹۴۵",
+              "correct": false
+            },
+            {
+              "text": "۶ ژوئن ۱۹۴۴",
+              "correct": false
+            }
+          ],
+          "explanation": "حمله هوایی ژاپن به پایگاه دریایی آمریکا در هاوایی، زمینه ورود مستقیم آمریکا به جنگ را فراهم کرد."
+        },
+        {
+          "question": "نبرد میدوی در کدام سال رخ داد؟",
+          "answers": [
+            {
+              "text": "۱۹۴۵",
+              "correct": false
+            },
+            {
+              "text": "۱۹۴۳",
+              "correct": false
+            },
+            {
+              "text": "۱۹۴۰",
+              "correct": false
+            },
+            {
+              "text": "۱۹۴۲",
+              "correct": true
+            }
+          ],
+          "explanation": "نبرد دریایی میدوی در ژوئن ۱۹۴۲ یکی از نقاط عطف جنگ اقیانوس آرام بود."
+        },
+        {
+          "question": "اولین شهر ژاپن که بمب اتمی بر آن انداخته شد کدام بود؟",
+          "answers": [
+            {
+              "text": "اوساکا",
+              "correct": false
+            },
+            {
+              "text": "هیروشیما",
+              "correct": true
+            },
+            {
+              "text": "ناگازاکی",
+              "correct": false
+            },
+            {
+              "text": "توکیو",
+              "correct": false
+            }
+          ],
+          "explanation": "بمب اتمی در ۶ اوت ۱۹۴۵ بر هیروشیما انداخته شد."
+        },
+        {
+          "question": "بمب اتمی دوم در اوت ۱۹۴۵ بر کدام شهر ژاپن انداخته شد؟",
+          "answers": [
+            {
+              "text": "ناگازاکی",
+              "correct": true
+            },
+            {
+              "text": "یوکوهاما",
+              "correct": false
+            },
+            {
+              "text": "ساپورو",
+              "correct": false
+            },
+            {
+              "text": "کیوتو",
+              "correct": false
+            }
+          ],
+          "explanation": "در ۹ اوت ۱۹۴۵ بمب اتمی بر ناگازاکی انداخته شد."
+        },
+        {
+          "question": "تسلیم رسمی ژاپن در چه تاریخی امضا شد؟",
+          "answers": [
+            {
+              "text": "۸ مه ۱۹۴۵",
+              "correct": false
+            },
+            {
+              "text": "۱۵ اوت ۱۹۴۵",
+              "correct": false
+            },
+            {
+              "text": "۶ اوت ۱۹۴۵",
+              "correct": false
+            },
+            {
+              "text": "۲ سپتامبر ۱۹۴۵",
+              "correct": true
+            }
+          ],
+          "explanation": "سند تسلیم ژاپن در ۲ سپتامبر ۱۹۴۵ روی ناو USS Missouri امضا شد."
+        }
+      ],
+      "page": "/pages/games/wwii-pacific/"
+    },
+    {
+      "id": "vietnam-war",
+      "title": "جنگ ویتنام",
+      "description": "از تقسیم ویتنام تا سقوط سایگون؛ بازی دانستنی درباره یکی از جنگ‌های مهم قرن بیستم.",
+      "category": "knowledge",
+      "icon": "🌿",
+      "duration": 3,
+      "type": "knowledge",
+      "timer": {
+        "enabled": true,
+        "seconds": 240
+      },
+      "questions": [
+        {
+          "question": "توافق ژنو ۱۹۵۴ ویتنام را به‌طور موقت در امتداد کدام مدار تقسیم کرد؟",
+          "answers": [
+            {
+              "text": "مدار هفتم",
+              "correct": false
+            },
+            {
+              "text": "مدار بیست‌وپنجم",
+              "correct": false
+            },
+            {
+              "text": "مدار هفدهم",
+              "correct": true
+            },
+            {
+              "text": "مدار سی‌ویکم",
+              "correct": false
+            }
+          ],
+          "explanation": "تقسیم موقت ویتنام در نزدیکی مدار هفدهم انجام شد؛ قرار بود انتخابات سراسری برگزار شود."
+        },
+        {
+          "question": "حادثه خلیج تونکین در کدام سال به تشدید دخالت آمریکا انجامید؟",
+          "answers": [
+            {
+              "text": "۱۹۶۸",
+              "correct": false
+            },
+            {
+              "text": "۱۹۶۴",
+              "correct": true
+            },
+            {
+              "text": "۱۹۷۳",
+              "correct": false
+            },
+            {
+              "text": "۱۹۵۴",
+              "correct": false
+            }
+          ],
+          "explanation": "قطعنامه خلیج تونکین در ۱۹۶۴ به دولت آمریکا اختیار گسترش عملیات نظامی را داد."
+        },
+        {
+          "question": "حمله تت در چه سالی رخ داد؟",
+          "answers": [
+            {
+              "text": "۱۹۷۰",
+              "correct": false
+            },
+            {
+              "text": "۱۹۶۵",
+              "correct": false
+            },
+            {
+              "text": "۱۹۷۲",
+              "correct": false
+            },
+            {
+              "text": "۱۹۶۸",
+              "correct": true
+            }
+          ],
+          "explanation": "حمله گسترده نیروهای ویتنام شمالی و ویت‌کنگ در تعطیلات تت ۱۹۶۸ رخ داد."
+        },
+        {
+          "question": "عملیات نظامی آمریکا در ویتنام با کدام نام شناخته می‌شد؟",
+          "answers": [
+            {
+              "text": "مشعل",
+              "correct": false
+            },
+            {
+              "text": "بارباروسا",
+              "correct": false
+            },
+            {
+              "text": "اورلرد",
+              "correct": false
+            },
+            {
+              "text": "رولینگ تاندر",
+              "correct": true
+            }
+          ],
+          "explanation": "عملیات رولینگ تاندر کارزار بمباران هوایی گسترده آمریکا علیه ویتنام شمالی بود."
+        },
+        {
+          "question": "سقوط سایگون و پایان جنگ ویتنام در چه سالی رخ داد؟",
+          "answers": [
+            {
+              "text": "۱۹۷۵",
+              "correct": true
+            },
+            {
+              "text": "۱۹۶۸",
+              "correct": false
+            },
+            {
+              "text": "۱۹۷۳",
+              "correct": false
+            },
+            {
+              "text": "۱۹۷۹",
+              "correct": false
+            }
+          ],
+          "explanation": "سایگون در ۳۰ آوریل ۱۹۷۵ به دست نیروهای ویتنام شمالی سقوط کرد."
+        }
+      ],
+      "page": "/pages/games/vietnam-war/"
+    },
+    {
+      "id": "greco-persian-wars",
+      "title": "نبردهای ایران و یونان باستان",
+      "description": "ماراتن، ترموپیل، سالامیس و پلاته؛ رویارویی هخامنشیان و دولت‌شهرهای یونان را مرور کن.",
+      "category": "knowledge",
+      "icon": "🏺",
+      "duration": 3,
+      "type": "knowledge",
+      "timer": {
+        "enabled": true,
+        "seconds": 240
+      },
+      "questions": [
+        {
+          "question": "نبرد ماراتن در چه سالی میان سپاه هخامنشی و آتنی‌ها رخ داد؟",
+          "answers": [
+            {
+              "text": "۴۸۰ پیش از میلاد",
+              "correct": false
+            },
+            {
+              "text": "۴۹۰ پیش از میلاد",
+              "correct": true
+            },
+            {
+              "text": "۳۳۱ پیش از میلاد",
+              "correct": false
+            },
+            {
+              "text": "۴۷۹ پیش از میلاد",
+              "correct": false
+            }
+          ],
+          "explanation": "در نبرد ماراتن، آتنی‌ها و متحدانشان سپاه اعزامی داریوش یکم را شکست دادند."
+        },
+        {
+          "question": "نبرد ترموپیل در زمان پادشاهی کدام شاه هخامنشی رخ داد؟",
+          "answers": [
+            {
+              "text": "کوروش بزرگ",
+              "correct": false
+            },
+            {
+              "text": "داریوش یکم",
+              "correct": false
+            },
+            {
+              "text": "اردشیر دوم",
+              "correct": false
+            },
+            {
+              "text": "خشایارشا",
+              "correct": true
+            }
+          ],
+          "explanation": "خشایارشا در لشکرکشی سال ۴۸۰ پیش از میلاد به یونان، از مسیر ترموپیل گذشت."
+        },
+        {
+          "question": "نبرد دریایی سالامیس در چه سالی رخ داد؟",
+          "answers": [
+            {
+              "text": "۴۴۹ پیش از میلاد",
+              "correct": false
+            },
+            {
+              "text": "۴۷۹ پیش از میلاد",
+              "correct": false
+            },
+            {
+              "text": "۴۸۰ پیش از میلاد",
+              "correct": true
+            },
+            {
+              "text": "۴۹۰ پیش از میلاد",
+              "correct": false
+            }
+          ],
+          "explanation": "ناوگان یونانی در تنگه سالامیس ناوگان هخامنشی را شکست داد."
+        },
+        {
+          "question": "فرمانده مشهور آتنی در نبرد دریایی سالامیس چه کسی بود؟",
+          "answers": [
+            {
+              "text": "میلتיאدس",
+              "correct": false
+            },
+            {
+              "text": "تمیستوکلس",
+              "correct": true
+            },
+            {
+              "text": "لئونیداس",
+              "correct": false
+            },
+            {
+              "text": "پریکلس",
+              "correct": false
+            }
+          ],
+          "explanation": "تمیستوکلس نقش محوری در راهبرد دریایی آتن و کشاندن ناوگان ایران به تنگه سالامیس داشت."
+        },
+        {
+          "question": "نبرد پلاته در سال ۴۷۹ پیش از میلاد با شکست کدام نیرو پایان یافت؟",
+          "answers": [
+            {
+              "text": "ارتش مقدونیه",
+              "correct": false
+            },
+            {
+              "text": "سپاه روم",
+              "correct": false
+            },
+            {
+              "text": "سپاه زمینی هخامنشی",
+              "correct": true
+            },
+            {
+              "text": "نیروی دریایی آتن",
+              "correct": false
+            }
+          ],
+          "explanation": "ائتلاف دولت‌شهرهای یونانی در پلاته سپاه هخامنشی را شکست داد."
+        }
+      ],
+      "page": "/pages/games/greco-persian-wars/"
+    },
+    {
+      "id": "iran-ancient-battles",
+      "title": "نبردهای ایران باستان",
+      "description": "از گوگمل و حران تا ادسا و قادسیه؛ تاریخ نظامی ایران باستان را محک بزن.",
+      "category": "knowledge",
+      "icon": "🛡️",
+      "duration": 3,
+      "type": "knowledge",
+      "timer": {
+        "enabled": true,
+        "seconds": 240
+      },
+      "questions": [
+        {
+          "question": "نبرد گوگمل در سال ۳۳۱ پیش از میلاد میان اسکندر و کدام شاه هخامنشی رخ داد؟",
+          "answers": [
+            {
+              "text": "داریوش سوم",
+              "correct": true
+            },
+            {
+              "text": "داریوش یکم",
+              "correct": false
+            },
+            {
+              "text": "اردشیر یکم",
+              "correct": false
+            },
+            {
+              "text": "خشایارشا",
+              "correct": false
+            }
+          ],
+          "explanation": "در نبرد گوگمل، اسکندر مقدونی سپاه داریوش سوم را شکست داد."
+        },
+        {
+          "question": "نبرد حران در سال ۵۳ پیش از میلاد میان روم و کدام حکومت ایرانی رخ داد؟",
+          "answers": [
+            {
+              "text": "اشکانیان",
+              "correct": true
+            },
+            {
+              "text": "صفویان",
+              "correct": false
+            },
+            {
+              "text": "ساسانیان",
+              "correct": false
+            },
+            {
+              "text": "هخامنشیان",
+              "correct": false
+            }
+          ],
+          "explanation": "سورنا، سردار اشکانی، سپاه کراسوس رومی را در نبرد حران شکست داد."
+        },
+        {
+          "question": "کدام سردار اشکانی در نبرد حران پیروزی مشهور بر رومیان به دست آورد؟",
+          "answers": [
+            {
+              "text": "سورنا",
+              "correct": true
+            },
+            {
+              "text": "مهرداد یکم",
+              "correct": false
+            },
+            {
+              "text": "اردوان دوم",
+              "correct": false
+            },
+            {
+              "text": "بلاش یکم",
+              "correct": false
+            }
+          ],
+          "explanation": "سورنا فرمانده سپاه اشکانی در نبرد حران بود."
+        },
+        {
+          "question": "نبرد ادسا در سال ۲۶۰ میلادی با اسارت کدام امپراتور روم همراه شد؟",
+          "answers": [
+            {
+              "text": "کنستانتین",
+              "correct": false
+            },
+            {
+              "text": "آگوستوس",
+              "correct": false
+            },
+            {
+              "text": "والریان",
+              "correct": true
+            },
+            {
+              "text": "تراژان",
+              "correct": false
+            }
+          ],
+          "explanation": "شاپور یکم ساسانی در نبرد ادسا امپراتور روم، والریان، را اسیر کرد."
+        },
+        {
+          "question": "نبرد قادسیه در جریان کدام رویداد تاریخی رخ داد؟",
+          "answers": [
+            {
+              "text": "حمله مغول به ایران",
+              "correct": false
+            },
+            {
+              "text": "جنگ‌های ایران و روم",
+              "correct": false
+            },
+            {
+              "text": "لشکرکشی اسکندر",
+              "correct": false
+            },
+            {
+              "text": "فتح ایران به دست مسلمانان",
+              "correct": true
+            }
+          ],
+          "explanation": "نبرد قادسیه در سده هفتم میلادی از نبردهای سرنوشت‌ساز در فتح ساسانیان بود."
+        }
+      ],
+      "page": "/pages/games/iran-ancient-battles/"
+    },
+    {
+      "id": "iran-medieval-battles",
+      "title": "نبردهای ایران در قرون میانه",
+      "description": "از نهاوند و دندانقان تا چالدران و جنگ‌های ایران و عثمانی؛ تاریخ نبردها را بشناس.",
+      "category": "knowledge",
+      "icon": "🏹",
+      "duration": 3,
+      "type": "knowledge",
+      "timer": {
+        "enabled": true,
+        "seconds": 240
+      },
+      "questions": [
+        {
+          "question": "نبرد نهاوند در حدود سال ۶۴۲ میلادی میان کدام دو نیرو رخ داد؟",
+          "answers": [
+            {
+              "text": "ساسانیان و سپاه خلافت راشدین",
+              "correct": true
+            },
+            {
+              "text": "مغولان و خوارزمشاهیان",
+              "correct": false
+            },
+            {
+              "text": "صفویان و عثمانیان",
+              "correct": false
+            },
+            {
+              "text": "اشکانیان و روم",
+              "correct": false
+            }
+          ],
+          "explanation": "نبرد نهاوند از آخرین مقاومت‌های بزرگ سازمان‌یافته ساسانیان در برابر سپاه عرب بود."
+        },
+        {
+          "question": "نبرد دندانقان در سال ۱۰۴۰ میلادی به پیروزی کدام دودمان انجامید؟",
+          "answers": [
+            {
+              "text": "ایلخانان",
+              "correct": false
+            },
+            {
+              "text": "سلجوقیان",
+              "correct": true
+            },
+            {
+              "text": "صفویان",
+              "correct": false
+            },
+            {
+              "text": "غزنویان",
+              "correct": false
+            }
+          ],
+          "explanation": "سلجوقیان در دندانقان مسعود غزنوی را شکست دادند و راه گسترش قدرتشان در ایران باز شد."
+        },
+        {
+          "question": "نبرد چالدران در سال ۱۵۱۴ میان کدام دو حکومت رخ داد؟",
+          "answers": [
+            {
+              "text": "سلجوقیان و بیزانس",
+              "correct": false
+            },
+            {
+              "text": "قاجاریان و روسیه",
+              "correct": false
+            },
+            {
+              "text": "صفویان و عثمانیان",
+              "correct": true
+            },
+            {
+              "text": "افشاریان و گورکانیان",
+              "correct": false
+            }
+          ],
+          "explanation": "در چالدران، سپاه عثمانی به رهبری سلیم اول بر نیروهای شاه اسماعیل صفوی پیروز شد."
+        },
+        {
+          "question": "کدام فناوری نظامی عثمانی در پیروزی چالدران نقش مهمی داشت؟",
+          "answers": [
+            {
+              "text": "توپخانه و سلاح‌های آتشین",
+              "correct": true
+            },
+            {
+              "text": "منجنیق‌های بزرگ",
+              "correct": false
+            },
+            {
+              "text": "فیل‌های جنگی",
+              "correct": false
+            },
+            {
+              "text": "ارابه‌های داس‌دار",
+              "correct": false
+            }
+          ],
+          "explanation": "برتری توپخانه و تفنگچیان عثمانی در برابر تاکتیک سواره‌نظام صفوی اهمیت داشت."
+        },
+        {
+          "question": "نبرد کرنال در سال ۱۷۳۹ میان نادرشاه و کدام امپراتوری رخ داد؟",
+          "answers": [
+            {
+              "text": "عثمانیان",
+              "correct": false
+            },
+            {
+              "text": "گورکانیان هند",
+              "correct": true
+            },
+            {
+              "text": "روسیه تزاری",
+              "correct": false
+            },
+            {
+              "text": "امپراتوری مغول چین",
+              "correct": false
+            }
+          ],
+          "explanation": "نادرشاه در کرنال سپاه محمدشاه گورکانی را شکست داد و مسیر لشکرکشی به دهلی را گشود."
+        }
+      ],
+      "page": "/pages/games/iran-medieval-battles/"
+    },
+    {
+      "id": "iran-modern-wars",
+      "title": "جنگ‌های ایران در دوران معاصر",
+      "description": "جنگ‌های ایران و روسیه، اشغال ایران در جنگ جهانی دوم و جنگ ایران و عراق را مرور کن.",
+      "category": "knowledge",
+      "icon": "🗺️",
+      "duration": 3,
+      "type": "knowledge",
+      "timer": {
+        "enabled": true,
+        "seconds": 240
+      },
+      "questions": [
+        {
+          "question": "معاهده گلستان در پایان کدام جنگ میان ایران و روسیه امضا شد؟",
+          "answers": [
+            {
+              "text": "جنگ ایران و عراق",
+              "correct": false
+            },
+            {
+              "text": "جنگ اول ایران و روسیه",
+              "correct": true
+            },
+            {
+              "text": "جنگ دوم ایران و روسیه",
+              "correct": false
+            },
+            {
+              "text": "جنگ جهانی اول",
+              "correct": false
+            }
+          ],
+          "explanation": "معاهده گلستان در ۱۸۱۳ پس از جنگ اول ایران و روسیه امضا شد."
+        },
+        {
+          "question": "معاهده ترکمانچای در چه سالی امضا شد؟",
+          "answers": [
+            {
+              "text": "۱۹۰۷",
+              "correct": false
+            },
+            {
+              "text": "۱۸۲۸",
+              "correct": true
+            },
+            {
+              "text": "۱۸۵۶",
+              "correct": false
+            },
+            {
+              "text": "۱۸۱۳",
+              "correct": false
+            }
+          ],
+          "explanation": "ترکمانچای در ۱۸۲۸ به جنگ دوم ایران و روسیه پایان داد."
+        },
+        {
+          "question": "اشغال ایران توسط نیروهای بریتانیا و شوروی در جنگ جهانی دوم در چه سالی آغاز شد؟",
+          "answers": [
+            {
+              "text": "۱۹۴۱",
+              "correct": true
+            },
+            {
+              "text": "۱۹۴۵",
+              "correct": false
+            },
+            {
+              "text": "۱۹۴۳",
+              "correct": false
+            },
+            {
+              "text": "۱۹۳۹",
+              "correct": false
+            }
+          ],
+          "explanation": "عملیات اشغال ایران در اوت ۱۹۴۱ با حمله هم‌زمان بریتانیا و شوروی آغاز شد."
+        },
+        {
+          "question": "جنگ ایران و عراق در چه تاریخی آغاز شد؟",
+          "answers": [
+            {
+              "text": "۳۱ شهریور ۱۳۵۹",
+              "correct": true
+            },
+            {
+              "text": "۱۲ فروردین ۱۳۵۸",
+              "correct": false
+            },
+            {
+              "text": "۲۲ بهمن ۱۳۵۷",
+              "correct": false
+            },
+            {
+              "text": "۲۷ تیر ۱۳۶۷",
+              "correct": false
+            }
+          ],
+          "explanation": "حمله گسترده عراق به ایران در ۳۱ شهریور ۱۳۵۹ آغاز شد."
+        },
+        {
+          "question": "قطعنامه ۵۹۸ شورای امنیت سازمان ملل درباره کدام جنگ بود؟",
+          "answers": [
+            {
+              "text": "جنگ ویتنام",
+              "correct": false
+            },
+            {
+              "text": "جنگ اول خلیج فارس",
+              "correct": false
+            },
+            {
+              "text": "جنگ ایران و عراق",
+              "correct": true
+            },
+            {
+              "text": "جنگ کره",
+              "correct": false
+            }
+          ],
+          "explanation": "قطعنامه ۵۹۸ در سال ۱۹۸۷ صادر شد و چارچوب آتش‌بس ایران و عراق را فراهم کرد."
+        }
+      ],
+      "page": "/pages/games/iran-modern-wars/"
     }
   ]
 }
