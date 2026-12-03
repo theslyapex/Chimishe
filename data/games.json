@@ -389,7 +389,8 @@
           ],
           "explanation": "ماچو پیچو از مهم‌ترین محوطه‌های تمدن اینکا در رشته‌کوه آند است."
         }
-      ]
+      ],
+      "page": "/pages/games/world-history-arena/"
     },
     {
       "id": "science-lab",
@@ -514,7 +515,8 @@
           ],
           "explanation": "حدود ۷۸ درصد جو خشک زمین از نیتروژن تشکیل شده است."
         }
-      ]
+      ],
+      "page": "/pages/games/science-lab/"
     },
     {
       "id": "world-geography-pro",
@@ -639,7 +641,8 @@
           ],
           "explanation": "اقیانوس آرام بزرگ‌ترین و عمیق‌ترین اقیانوس زمین است."
         }
-      ]
+      ],
+      "page": "/pages/games/world-geography-pro/"
     },
     {
       "id": "tech-frontier",
@@ -764,7 +767,8 @@
           ],
           "explanation": "HTTPS با استفاده از TLS ارتباط میان مرورگر و سرور را رمزنگاری و احراز هویت می‌کند."
         }
-      ]
+      ],
+      "page": "/pages/games/tech-frontier/"
     },
     {
       "id": "logic-detective",
@@ -889,7 +893,8 @@
           ],
           "explanation": "پیش از روشن کردن هر وسیله، باید خود کبریت را روشن کنی."
         }
-      ]
+      ],
+      "page": "/pages/games/logic-detective/"
     }
   ]
 }
