@@ -145,6 +145,7 @@ h1 span{color:var(--lime)}
   .mobile-menu-toggle img{width:21px;height:21px;filter:brightness(0) invert(1)}
   .mobile-menu{position:absolute;display:grid;gap:4px;top:72px;right:14px;left:14px;z-index:30;padding:10px;border:1px solid var(--line);border-radius:16px;background:rgba(18,26,45,.97);box-shadow:0 18px 50px rgba(0,0,0,.35);backdrop-filter:blur(16px)}
   .mobile-menu[hidden]{display:none}
+  .mobile-menu[hidden]{display:none}
   .mobile-menu a{display:flex;align-items:center;gap:11px;padding:11px 12px;border-radius:10px;color:#d9e0ed;font-size:12px}
   .mobile-menu a:hover{background:rgba(200,241,105,.08);color:var(--lime)}
   .mobile-menu img{width:18px;height:18px;object-fit:contain;filter:brightness(0) saturate(100%) invert(85%) sepia(31%) saturate(603%) hue-rotate(35deg) brightness(105%)}
