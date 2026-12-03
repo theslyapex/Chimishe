@@ -165,3 +165,5 @@ img{display:block;max-width:100%}
 
 .site-header.game-page-header>.header-cta{display:inline-flex}
 @media(max-width:760px){.site-header.game-page-header>.header-cta{display:inline-flex;padding:10px 13px;font-size:10px}.site-header.game-page-header>.header-cta img{width:15px;height:15px}}
+
+.filter-chip .filter-icon{width:15px;height:15px;flex:0 0 15px;display:block;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:color .2s}
