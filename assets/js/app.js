@@ -31,6 +31,15 @@
   let items = [];
   let active = 'all';
   const labels = {quiz:'آزمون',knowledge:'دانستنی',poll:'انتخاب سخت',challenge:'چالش مهارتی',history:'تاریخ و نبردها'};
+  const iconFallbacks = {
+    'wwi-origins':'🪖',
+    'wwi-endgame':'🕊️',
+    'iran-modern-wars':'🇮🇷',
+    'crusades':'⚔️',
+    'napoleonic-wars':'👑',
+    'punic-wars':'🏛️',
+    'hundred-years-war':'🛡️'
+  };
   const iconUrls = {
     'astronomy-frontier':'https://img.icons8.com/ios/100/planet.png',
     'ocean-depths':'https://img.icons8.com/ios/100/waves.png',
@@ -104,13 +113,23 @@
     }
     grid.innerHTML = visible.map((item,index) => {
       const icon = iconUrls[item.id] || iconUrls['brain-quick'];
+      const fallbackIcon = iconFallbacks[item.id] || '🎮';
       const href = item.page || '/play.html?id=' + encodeURIComponent(item.id);
       return `<a class="game-card ${index === 0 ? 'game-card-featured' : ''}" href="${href}">
-        <div class="game-card-top"><span class="game-icon"><img src="${icon}" alt="" width="34" height="34" loading="lazy"></span><span class="game-tag">${labels[item.category] || 'بازی'}</span></div>
+        <div class="game-card-top"><span class="game-icon"><img class="game-card-icon-image" src="${icon}" alt="" width="34" height="34" loading="lazy" data-fallback="${fallbackIcon}"></span><span class="game-tag">${labels[item.category] || 'بازی'}</span></div>
         <div class="game-card-copy"><h3>${item.title}</h3><p>${item.description}</p></div>
         <div class="game-card-bottom"><span><img class="mini-icon" src="https://img.icons8.com/ios/50/clock--v1.png" alt="" width="15" height="15"> ${new Intl.NumberFormat('fa-IR').format(item.duration)} دقیقه</span><b>شروع بازی <img src="https://img.icons8.com/ios/50/long-arrow-left.png" alt="" width="17" height="17"></b></div>
       </a>`;
     }).join('');
+    grid.querySelectorAll('.game-card-icon-image').forEach(iconImage => {
+      iconImage.addEventListener('error', () => {
+        const fallback = document.createElement('span');
+        fallback.className = 'game-icon-fallback';
+        fallback.setAttribute('aria-hidden', 'true');
+        fallback.textContent = iconImage.dataset.fallback || '🎮';
+        iconImage.replaceWith(fallback);
+      }, { once: true });
+    });
     grid.querySelectorAll('.game-card').forEach(card => {
       card.addEventListener('pointermove', event => {
         if (event.pointerType === 'touch') return;
@@ -125,7 +144,7 @@
     active = button.dataset.filter;
     render();
   }));
-  fetch('/data/games.json?v=20261204-games3').then(response => {
+  fetch('/data/games.json?v=20261204-games4').then(response => {
     if (!response.ok) throw new Error('content');
     return response.json();
   }).then(data => {
