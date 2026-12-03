@@ -78,12 +78,12 @@
   };
  }
 
- function renderMiniResult(title,description,headline,retry){
-  stopQuizTimer();completeDailyChallenge();
+ function renderMiniResult(title,description,headline,retry,completed=true){
+  stopQuizTimer();if(completed)completeDailyChallenge();
   root.innerHTML=`<div class="result-mark">${iconImg('trophy--v1')}</div><span class="eyebrow">نتیجه چالش مهارتی</span><h1>${esc(title)}</h1><div class="result-highlight"><span>عملکرد تو</span><strong>${esc(headline)}</strong></div><p class="result-copy">${esc(description)}</p><div class="share-actions"><button class="btn btn-primary" id="share-mini-result">${iconImg('share')} اشتراک‌گذاری نتیجه</button><button class="btn secondary-btn" id="retry-mini-result">${iconImg('restart')} دوباره بازی می‌کنم</button><a class="btn secondary-btn" href="${esc(nextGameHref())}">${iconImg('shuffle')} یه بازی دیگه</a></div>`;
-  const shareText=`در چالش «${titleFor()}» نتیجه من: ${headline}. تو هم امتحان کن!`;
+  const shareText=`در چالش «${titleFor()}» نتیجه من: ${headline}. تو هم امتحان کن!`;const shareUrl=new URL(location.href);shareUrl.searchParams.set('shared','1');shareUrl.searchParams.set('title',title);shareUrl.searchParams.set('desc',description);shareUrl.searchParams.set('type','challenge');shareUrl.searchParams.set('headline',headline);
   document.getElementById('retry-mini-result').onclick=retry;
-  document.getElementById('share-mini-result').onclick=async()=>{try{if(navigator.share)await navigator.share({title:'چی میشه؟',text:shareText,url:location.href});else{await navigator.clipboard.writeText(shareText+' '+location.href);document.getElementById('share-mini-result').innerHTML=iconImg('copy')+' کپی شد'}}catch(e){if(e.name!=='AbortError')window.prompt('نتیجه را کپی کن:',shareText+' '+location.href)}};
+  document.getElementById('share-mini-result').onclick=async()=>{try{if(navigator.share)await navigator.share({title:'چی میشه؟',text:shareText,url:shareUrl.toString()});else{await navigator.clipboard.writeText(shareText+' '+shareUrl.toString());document.getElementById('share-mini-result').innerHTML=iconImg('copy')+' کپی شد'}}catch(e){if(e.name!=='AbortError')window.prompt('نتیجه را کپی کن:',shareText+' '+shareUrl.toString())}};
  }
  function renderReaction(){
   let phase='intro',round=0,startedAt=0,results=[],waitTimer=null;
@@ -91,7 +91,7 @@
   const target=root.querySelector('#reaction-target'),status=root.querySelector('#reaction-status'),start=root.querySelector('#reaction-start');
   const begin=()=>{phase='waiting';target.disabled=false;target.className='reaction-target is-waiting';target.textContent='صبر کن...';status.textContent='وقتی سبز شد، سریع کلیک کن';start.disabled=true;waitTimer=setTimeout(()=>{phase='ready';startedAt=performance.now();target.disabled=false;target.className='reaction-target is-ready';target.textContent='الان کلیک کن!';status.textContent='همین حالا!'},1300+Math.random()*2200)};
   start.onclick=()=>{round=0;results=[];start.hidden=true;begin()};
-  target.onclick=()=>{if(phase==='waiting'){clearTimeout(waitTimer);phase='intro';renderMiniResult('زودتر از موعد کلیک کردی!','در این تست باید تا سبز شدن دکمه صبر کنی. تمرکز کن و دوباره امتحان کن.','خطای شروع زودهنگام',renderReaction);return}if(phase!=='ready')return;const elapsed=Math.round(performance.now()-startedAt);results.push(elapsed);round++;if(round<3){phase='pause';target.disabled=true;target.className='reaction-target';target.textContent='ثبت شد';status.textContent='دور '+faNumber(round)+' از ۳ · '+faNumber(elapsed)+' میلی‌ثانیه';setTimeout(begin,850)}else{const avg=Math.round(results.reduce((a,b)=>a+b,0)/results.length);const rating=avg<220?'واکنش فوق‌العاده سریع':avg<300?'واکنش سریع':avg<380?'واکنش معمولی':'برای سرعت بیشتر تمرین کن';renderMiniResult('آزمایش واکنش تمام شد',`زمان‌های تو: ${results.map(faNumber).join('، ')} میلی‌ثانیه. ${rating}.`,faNumber(avg)+' میلی‌ثانیه میانگین',renderReaction)}};
+  target.onclick=()=>{if(phase==='waiting'){clearTimeout(waitTimer);phase='intro';renderMiniResult('زودتر از موعد کلیک کردی!','در این تست باید تا سبز شدن دکمه صبر کنی. تمرکز کن و دوباره امتحان کن.','خطای شروع زودهنگام',renderReaction,false);return}if(phase!=='ready')return;const elapsed=Math.round(performance.now()-startedAt);results.push(elapsed);round++;if(round<3){phase='pause';target.disabled=true;target.className='reaction-target';target.textContent='ثبت شد';status.textContent='دور '+faNumber(round)+' از ۳ · '+faNumber(elapsed)+' میلی‌ثانیه';setTimeout(begin,850)}else{const avg=Math.round(results.reduce((a,b)=>a+b,0)/results.length);const rating=avg<220?'واکنش فوق‌العاده سریع':avg<300?'واکنش سریع':avg<380?'واکنش معمولی':'برای سرعت بیشتر تمرین کن';renderMiniResult('آزمایش واکنش تمام شد',`زمان‌های تو: ${results.map(faNumber).join('، ')} میلی‌ثانیه. ${rating}.`,faNumber(avg)+' میلی‌ثانیه میانگین',renderReaction)}};
  }
  function renderMemory(){
   const symbols=['●','◆','▲','■'];let sequence=[],level=3,inputIndex=0,showing=false,flashTimer=null;
@@ -101,7 +101,7 @@
   const showSequence=()=>{showing=true;inputIndex=0;status.textContent='به ترتیب نگاه کن';let i=0;const step=()=>{if(i>=sequence.length){flash.textContent='؟';showing=false;status.textContent='حالا همان ترتیب را انتخاب کن';return}flash.textContent=symbols[sequence[i]];i++;flashTimer=setTimeout(()=>{flash.textContent='·';flashTimer=setTimeout(step,260)},620)};step()};
   const nextLevel=()=>{if(level>5){finish();return}if(!sequence.length){for(let i=0;i<3;i++)sequence.push(Math.floor(Math.random()*4))}else sequence.push(Math.floor(Math.random()*4));meta.textContent='مرحله '+faNumber(level)+' از ۵ · '+faNumber(sequence.length)+' نشانه';showSequence()};
   start.onclick=()=>{start.hidden=true;sequence=[];level=1;nextLevel()};
-  root.querySelectorAll('[data-memory]').forEach(btn=>btn.onclick=()=>{if(showing||!sequence.length)return;const value=Number(btn.dataset.memory);btn.classList.add('is-pressed');setTimeout(()=>btn.classList.remove('is-pressed'),160);if(value!==sequence[inputIndex]){clearTimeout(flashTimer);renderMiniResult('الگو از دست رفت','یک نشانه با ترتیب درست مطابقت نداشت. کمی تمرین کن و دوباره برگرد.','مرحله '+faNumber(level)+' از ۵',renderMemory);return}inputIndex++;if(inputIndex===sequence.length){level++;status.textContent='درست بود! مرحله بعدی...';setTimeout(nextLevel,650)}});
+  root.querySelectorAll('[data-memory]').forEach(btn=>btn.onclick=()=>{if(showing||!sequence.length)return;const value=Number(btn.dataset.memory);btn.classList.add('is-pressed');setTimeout(()=>btn.classList.remove('is-pressed'),160);if(value!==sequence[inputIndex]){clearTimeout(flashTimer);renderMiniResult('الگو از دست رفت','یک نشانه با ترتیب درست مطابقت نداشت. کمی تمرین کن و دوباره برگرد.','مرحله '+faNumber(level)+' از ۵',renderMemory,false);return}inputIndex++;if(inputIndex===sequence.length){level++;status.textContent='درست بود! مرحله بعدی...';setTimeout(nextLevel,650)}});
  }
  function renderMathSprint(){
   let seconds=60,score=0,answered=0,current=null,timer=null,started=false;
@@ -122,10 +122,10 @@
   document.title=game.title+' | چی میشه؟';
   const meta=document.querySelector('meta[name="description"]');if(meta)meta.content=game.description;
  function renderSharedResult(){
-  const sharedTitle=safeParam('title');const sharedDescription=safeParam('desc',260);const sharedType=safeParam('type',24);const sharedChoice=safeParam('choice',100);
+  const sharedTitle=safeParam('title');const sharedDescription=safeParam('desc',260);const sharedType=safeParam('type',24);const sharedChoice=safeParam('choice',100);const sharedHeadline=safeParam('headline',100);
   const score=Number(params.get('score'));const max=Number(params.get('max'));
-  const summary=sharedType==='poll'?(sharedChoice?'انتخاب: '+sharedChoice:'نتیجه یک انتخاب'):(Number.isFinite(score)&&Number.isFinite(max)&&max>0&&score>=0&&score<=max?faNumber(score)+' از '+faNumber(max):'نتیجه بازی');
-  const cleanUrl=new URL(location.href);['shared','title','desc','type','score','max'].forEach(key=>cleanUrl.searchParams.delete(key));
+  const summary=sharedType==='poll'?(sharedChoice?'انتخاب: '+sharedChoice:'نتیجه یک انتخاب'):sharedType==='challenge'?(sharedHeadline||'نتیجه چالش'):(Number.isFinite(score)&&Number.isFinite(max)&&max>0&&score>=0&&score<=max?faNumber(score)+' از '+faNumber(max):'نتیجه بازی');
+  const cleanUrl=new URL(location.href);['shared','title','desc','type','score','max','headline'].forEach(key=>cleanUrl.searchParams.delete(key));
   root.innerHTML='<div class="shared-result"><div class="shared-result-head">'+iconImg('trophy--v1')+'<span class="eyebrow">نتیجه‌ای که به اشتراک گذاشته شده</span></div><h1>'+esc(sharedTitle||titleFor())+'</h1><div class="shared-score">'+esc(summary)+'</div><p class="result-copy">'+esc(sharedDescription||'این نتیجه از طرف یکی از دوستانت به اشتراک گذاشته شده است.')+'</p><p class="shared-note">این نتیجه توسط فرستنده وارد شده و به‌صورت آنلاین تأیید نشده است.</p><div class="share-actions"><button class="btn btn-primary" id="play-shared">'+iconImg('play--v1')+' منم بازی می‌کنم</button><button class="btn secondary-btn" id="copy-challenge">'+iconImg('copy')+' کپی لینک بازی</button></div></div>';
   document.getElementById('play-shared').onclick=()=>{history.replaceState({},'',cleanUrl);params.delete('shared');index=0;answers=[];startCurrentGame()};
   document.getElementById('copy-challenge').onclick=async()=>{try{await navigator.clipboard.writeText(cleanUrl.toString());document.getElementById('copy-challenge').innerHTML=iconImg('copy')+' لینک کپی شد'}catch(_){window.prompt('لینک بازی:',cleanUrl.toString())}};
