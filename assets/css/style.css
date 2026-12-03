@@ -4,3 +4,19 @@
 @media(max-width:760px){.site-header{height:68px;padding:0 17px}.site-header nav{display:none}.brand{font-size:20px}.hero{padding:48px 22px 40px;grid-template-columns:1fr;gap:10px}.hero-copy{text-align:center}.hero-copy>p{margin:0 auto}.hero-actions,.hero-proof{justify-content:center}.hero-art{height:310px;order:-1}.question-tile{width:175px;height:190px}.question-tile>span{font-size:73px}.question-tile b{font-size:21px}.orbit-one{width:260px;height:220px}.orbit-two{width:310px;height:260px}.float-top{top:22px;right:0}.float-bottom{bottom:18px;left:0}.section{padding:55px 18px}.section-heading h2{font-size:25px}.game-grid{grid-template-columns:1fr 1fr;gap:10px}.game-card{padding:15px;min-height:190px}.game-card h3{font-size:14px}.game-card p{font-size:10px}.daily-section{margin:0 16px 55px;padding:23px 20px;gap:13px;flex-wrap:wrap}.daily-symbol{font-size:45px}.daily-section h2{font-size:19px}.daily-section>div:nth-child(2){flex:1}.btn-light{margin:0;width:100%}.share-section{margin:0 15px 55px;gap:20px;padding:10px}.share-graphic{width:110px;height:110px;flex-basis:110px}.share-graphic span{font-size:34px}.share-section h2{font-size:19px}.share-section p{font-size:11px}.ticker{gap:12px;font-size:9px}.ticker span:last-child{display:none}}
 @media(max-width:390px){.game-grid{grid-template-columns:1fr}.game-card{min-height:170px}.section-count{display:none}.hero-art{height:280px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Daily challenge and Icons8 interface assets */
+.daily-section{gap:24px;align-items:center}
+.daily-symbol{width:64px;height:64px;flex:0 0 64px;display:grid;place-items:center;border-radius:19px;background:rgba(24,38,25,.1)}
+.daily-symbol img{width:42px;height:42px;object-fit:contain}
+.daily-copy{flex:1;min-width:0}
+.daily-meta{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:13px;font-size:10px;color:#526044}
+.daily-meta span{display:inline-flex;align-items:center;gap:6px}
+.daily-meta img{width:17px;height:17px;object-fit:contain}
+.daily-meta b{font-size:13px;color:#26351d}
+.game-icon img{width:28px;height:28px;object-fit:contain}
+.game-card-bottom>span{display:inline-flex;align-items:center;gap:5px}
+.mini-icon{width:14px;height:14px;object-fit:contain;opacity:.72}
+.site-footer a[href*="icons8.com"]{font-size:10px;color:#8792a6}
+.site-footer a[href*="icons8.com"]:hover{color:var(--lime)}
+@media(max-width:700px){.daily-section{align-items:flex-start;flex-wrap:wrap;padding:25px}.daily-copy{flex:1 1 calc(100% - 88px)}.daily-section>.btn{width:100%;margin-top:5px}.daily-meta{gap:8px;flex-direction:column;align-items:flex-start}}
