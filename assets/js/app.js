@@ -60,7 +60,7 @@
     title.textContent = dailyGame.title;
     description.textContent = dailyGame.description + ' این بازی، چالش منتخب امروز است.';
     link.href = (dailyGame.page || '/play.html?id=' + encodeURIComponent(dailyGame.id)) + (dailyGame.page ? '?daily=1' : '&daily=1');
-    link.innerHTML = (completedToday ? 'مرور چالش امروز' : 'شروع چالش') + ' <img src="https://img.icons8.com/ios/50/arrow-left.png" alt="" width="18" height="18">';
+    link.innerHTML = (completedToday ? 'مرور چالش امروز' : 'شروع چالش') + ' <img src="https://img.icons8.com/ios/50/' + (completedToday ? 'eye' : 'play') + '.png" alt="" width="18" height="18" loading="eager">';
     streak.textContent = new Intl.NumberFormat('fa-IR').format(activeStreak);
     status.textContent = completedToday ? 'چالش امروز تکمیل شده، فردا برای ادامه زنجیره برگرد!' : activeStreak > 0 ? 'امروز هم بازی کن تا زنجیره ' + new Intl.NumberFormat('fa-IR').format(activeStreak) + ' روزه‌ات حفظ شود.' : 'با تکمیل چالش امروز، زنجیره‌ات شروع می‌شود.';
   };
