@@ -52,6 +52,14 @@
     'greco-persian-wars':'https://img.icons8.com/ios/100/greek-pillar.png',
     'iran-ancient-battles':'https://img.icons8.com/ios/100/shield.png',
     'iran-medieval-battles':'https://img.icons8.com/ios/100/sword.png',
+    'alexander-campaigns':'https://img.icons8.com/ios/100/sword.png',
+    'crusades':'https://img.icons8.com/ios/100/medieval.png',
+    'napoleonic-wars':'https://img.icons8.com/ios/100/napoleon.png',
+    'punic-wars':'https://img.icons8.com/ios/100/roman-helmet.png',
+    'korean-war':'https://img.icons8.com/ios/100/soldier.png',
+    'mongol-invasion-iran':'https://img.icons8.com/ios/100/archer.png',
+    'ottoman-safavid-wars':'https://img.icons8.com/ios/100/castle.png',
+    'hundred-years-war':'https://img.icons8.com/ios/100/crossed-swords.png',
     'iran-modern-wars':'https://img.icons8.com/ios/100/iran.png'
   };
   const dateKey = date => [date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');
@@ -111,7 +119,7 @@
     active = button.dataset.filter;
     render();
   }));
-  fetch('/data/games.json?v=20261204-history').then(response => {
+  fetch('/data/games.json?v=20261204-history2').then(response => {
     if (!response.ok) throw new Error('content');
     return response.json();
   }).then(data => {
