@@ -32,6 +32,12 @@
   let active = 'all';
   const labels = {quiz:'آزمون',knowledge:'دانستنی',poll:'انتخاب سخت',challenge:'چالش مهارتی',history:'تاریخ و نبردها'};
   const iconUrls = {
+    'astronomy-frontier':'https://img.icons8.com/ios/100/planet.png',
+    'ocean-depths':'https://img.icons8.com/ios/100/waves.png',
+    'human-body':'https://img.icons8.com/ios/100/heart-with-pulse.png',
+    'inventions-timeline':'https://img.icons8.com/ios/100/light-on.png',
+    'greek-mythology':'https://img.icons8.com/ios/100/greek-pillar.png',
+    'economics-basics':'https://img.icons8.com/ios/100/combo-chart.png',
     'risk-style':'https://img.icons8.com/ios/100/theatre-mask.png',
     'curious-facts':'https://img.icons8.com/ios/100/brain.png',
     'brain-quick':'https://img.icons8.com/ios/100/puzzle.png',
@@ -119,7 +125,7 @@
     active = button.dataset.filter;
     render();
   }));
-  fetch('/data/games.json?v=20261204-history2').then(response => {
+  fetch('/data/games.json?v=20261204-games3').then(response => {
     if (!response.ok) throw new Error('content');
     return response.json();
   }).then(data => {
