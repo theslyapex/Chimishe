@@ -11,7 +11,7 @@
     const visible = items.filter(item => active === 'all' || item.category === active);
     count.textContent = visible.length + ' بازی برای انتخاب';
     if (!visible.length) { grid.innerHTML = '<p class="empty-state">فعلاً بازی‌ای در این دسته نداریم.</p>'; return; }
-    grid.innerHTML = visible.map(item => `<a class="game-card" href="${item.page || `/play.html?id=${encodeURIComponent(item.id)}`} ">
+    grid.innerHTML = visible.map(item => `<a class="game-card" href="${item.page || `/play.html?id=${encodeURIComponent(item.id)}`}">
       <div class="game-card-top"><span class="game-icon" aria-hidden="true">${item.icon}</span><span class="game-tag">${labels[item.category] || 'بازی'}</span></div>
       <h3>${item.title}</h3><p>${item.description}</p>
       <div class="game-card-bottom"><span>◷ ${item.duration} دقیقه</span><b>شروع بازی ←</b></div>
