@@ -74,7 +74,7 @@ h1 span{color:var(--lime)}
 .filter-chip.active,.filter-chip:hover{background:var(--lime);border-color:var(--lime);color:#18202a;font-weight:800}
 .filter-chip.active img,.filter-chip:hover img{filter:brightness(0) saturate(100%) invert(7%) sepia(18%) saturate(1450%) hue-rotate(184deg) brightness(92%)}
 .game-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:minmax(205px,auto);gap:14px}
-.game-card{--pointer-x:50%;--pointer-y:50%;position:relative;isolation:isolate;overflow:hidden;grid-column:span 2;min-height:218px;padding:22px;border:1px solid var(--line);border-radius:19px;background:linear-gradient(145deg,rgba(25,36,58,.97),rgba(17,25,42,.98));display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s}
+.game-card{--pointer-x:50%;--pointer-y:50%;position:relative;isolation:isolate;overflow:hidden;grid-column:span 3;min-height:218px;padding:22px;border:1px solid var(--line);border-radius:19px;background:linear-gradient(145deg,rgba(25,36,58,.97),rgba(17,25,42,.98));display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s}
 .game-card:before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;background:radial-gradient(240px circle at var(--pointer-x) var(--pointer-y),rgba(200,241,105,.13),transparent 72%);transition:opacity .25s}
 .game-card:hover{transform:translateY(-5px);border-color:rgba(200,241,105,.4);box-shadow:0 20px 55px rgba(0,0,0,.2)}
 .game-card:hover:before{opacity:1}
