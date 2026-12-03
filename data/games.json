@@ -102,6 +102,7 @@
     },
     {
       "id": "curious-facts",
+      "timer": {"enabled": true, "seconds": 180},
       "title": "چقدر دانستنی بلدی؟",
       "description": "۵ سؤال کوتاه از علم و جهان؛ چندتاش رو درست جواب می‌دی؟",
       "category": "knowledge",
@@ -204,6 +205,7 @@
     },
     {
       "id": "brain-quick",
+      "timer": {"enabled": true, "seconds": 60},
       "title": "چالش یک دقیقه‌ای مغز",
       "description": "یک معمای کوتاه؛ قبل از دیدن جواب کمی فکر کن!",
       "category": "knowledge",
