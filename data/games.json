@@ -895,6 +895,36 @@
         }
       ],
       "page": "/pages/games/logic-detective/"
+    },
+    {
+      "id": "reaction-test",
+      "title": "تست سرعت واکنش",
+      "description": "منتظر علامت سبز بمان و در کسری از ثانیه واکنش نشان بده. سه دور برای ثبت رکورد!",
+      "category": "challenge",
+      "icon": "⚡",
+      "duration": 1,
+      "type": "reaction",
+      "page": "/pages/games/reaction-test/"
+    },
+    {
+      "id": "memory-sequence",
+      "title": "حافظه دیداری",
+      "description": "الگوی شکل‌ها را به خاطر بسپار و در پنج مرحله سخت‌تر، ترتیب را درست تکرار کن.",
+      "category": "challenge",
+      "icon": "🧩",
+      "duration": 2,
+      "type": "memory",
+      "page": "/pages/games/memory-sequence/"
+    },
+    {
+      "id": "math-sprint",
+      "title": "محاسبه سرعتی",
+      "description": "در ۶۰ ثانیه چند مسئله ریاضی را درست حل می‌کنی؟ سرعت و دقتت را هم‌زمان محک بزن.",
+      "category": "challenge",
+      "icon": "➗",
+      "duration": 1,
+      "type": "math",
+      "page": "/pages/games/math-sprint/"
     }
   ]
 }
