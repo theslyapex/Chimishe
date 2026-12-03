@@ -102,7 +102,10 @@
     },
     {
       "id": "curious-facts",
-      "timer": {"enabled": true, "seconds": 180},
+      "timer": {
+        "enabled": true,
+        "seconds": 180
+      },
       "title": "چقدر دانستنی بلدی؟",
       "description": "۵ سؤال کوتاه از علم و جهان؛ چندتاش رو درست جواب می‌دی؟",
       "category": "knowledge",
@@ -205,7 +208,10 @@
     },
     {
       "id": "brain-quick",
-      "timer": {"enabled": true, "seconds": 60},
+      "timer": {
+        "enabled": true,
+        "seconds": 60
+      },
       "title": "چالش یک دقیقه‌ای مغز",
       "description": "یک معمای کوتاه؛ قبل از دیدن جواب کمی فکر کن!",
       "category": "knowledge",
@@ -259,6 +265,631 @@
         }
       ],
       "page": "/pages/games/hard-choice/"
+    },
+    {
+      "id": "world-history-arena",
+      "title": "نبرد تاریخ جهان",
+      "description": "۵ پرسش از امپراتوری‌ها، انقلاب‌ها و نقطه‌عطف‌های تاریخ؛ حافظه تاریخی‌ات چقدر آماده است؟",
+      "category": "knowledge",
+      "icon": "🏛️",
+      "duration": 3,
+      "type": "knowledge",
+      "timer": {
+        "enabled": true,
+        "seconds": 180
+      },
+      "questions": [
+        {
+          "question": "امپراتوری روم غربی معمولاً در چه سالی سقوط‌کرده در نظر گرفته می‌شود؟",
+          "answers": [
+            {
+              "text": "۳۹۵ میلادی",
+              "correct": false
+            },
+            {
+              "text": "۴۷۶ میلادی",
+              "correct": true
+            },
+            {
+              "text": "۵۲۷ میلادی",
+              "correct": false
+            },
+            {
+              "text": "۶۱۰ میلادی",
+              "correct": false
+            }
+          ],
+          "explanation": "سال ۴۷۶ میلادی، زمان برکناری رومولوس آگوستولوس، تاریخ قراردادی پایان امپراتوری روم غربی است."
+        },
+        {
+          "question": "کدام دودمان در چین ساخت دیوار بزرگ را در مقیاس گسترده توسعه داد؟",
+          "answers": [
+            {
+              "text": "هان",
+              "correct": false
+            },
+            {
+              "text": "تانگ",
+              "correct": false
+            },
+            {
+              "text": "مینگ",
+              "correct": true
+            },
+            {
+              "text": "سونگ",
+              "correct": false
+            }
+          ],
+          "explanation": "بخش بزرگی از دیوار موجود امروزی در دوره دودمان مینگ بازسازی و تقویت شد."
+        },
+        {
+          "question": "انقلاب صنعتی نخست از کدام کشور آغاز شد؟",
+          "answers": [
+            {
+              "text": "فرانسه",
+              "correct": false
+            },
+            {
+              "text": "بریتانیا",
+              "correct": true
+            },
+            {
+              "text": "آلمان",
+              "correct": false
+            },
+            {
+              "text": "هلند",
+              "correct": false
+            }
+          ],
+          "explanation": "تحولات صنعتی از نیمه دوم قرن هجدهم ابتدا در بریتانیا شتاب گرفت."
+        },
+        {
+          "question": "قسطنطنیه در چه سالی به دست عثمانی‌ها فتح شد؟",
+          "answers": [
+            {
+              "text": "۱۳۰۲",
+              "correct": false
+            },
+            {
+              "text": "۱۴۵۳",
+              "correct": true
+            },
+            {
+              "text": "۱۵۱۷",
+              "correct": false
+            },
+            {
+              "text": "۱۶۸۳",
+              "correct": false
+            }
+          ],
+          "explanation": "محمد دوم در ۲۹ مه ۱۴۵۳ قسطنطنیه را فتح کرد."
+        },
+        {
+          "question": "کدام تمدن با شهر ماچو پیچو پیوند دارد؟",
+          "answers": [
+            {
+              "text": "مایا",
+              "correct": false
+            },
+            {
+              "text": "آزتک",
+              "correct": false
+            },
+            {
+              "text": "اینکا",
+              "correct": true
+            },
+            {
+              "text": "اولمک",
+              "correct": false
+            }
+          ],
+          "explanation": "ماچو پیچو از مهم‌ترین محوطه‌های تمدن اینکا در رشته‌کوه آند است."
+        }
+      ]
+    },
+    {
+      "id": "science-lab",
+      "title": "آزمایشگاه علم",
+      "description": "از فیزیک و زیست‌شناسی تا شیمی؛ پنج سؤال علمی با توضیح پاسخ‌ها.",
+      "category": "knowledge",
+      "icon": "⚛️",
+      "duration": 3,
+      "type": "knowledge",
+      "timer": {
+        "enabled": true,
+        "seconds": 180
+      },
+      "questions": [
+        {
+          "question": "واحد اندازه‌گیری نیروی الکتریکی در دستگاه SI چیست؟",
+          "answers": [
+            {
+              "text": "ژول",
+              "correct": false
+            },
+            {
+              "text": "وات",
+              "correct": false
+            },
+            {
+              "text": "آمپر",
+              "correct": false
+            },
+            {
+              "text": "نیوتن",
+              "correct": true
+            }
+          ],
+          "explanation": "نیوتن واحد نیرو است؛ آمپر جریان الکتریکی و وات توان را اندازه می‌گیرد."
+        },
+        {
+          "question": "کدام بخش سلول بیشتر انرژی قابل استفاده سلول را تولید می‌کند؟",
+          "answers": [
+            {
+              "text": "هسته",
+              "correct": false
+            },
+            {
+              "text": "میتوکندری",
+              "correct": true
+            },
+            {
+              "text": "ریبوزوم",
+              "correct": false
+            },
+            {
+              "text": "غشای سلولی",
+              "correct": false
+            }
+          ],
+          "explanation": "میتوکندری محل اصلی تولید ATP در تنفس هوازی سلول‌های یوکاریوتی است."
+        },
+        {
+          "question": "عدد اتمی یک عنصر نشان‌دهنده تعداد کدام ذره است؟",
+          "answers": [
+            {
+              "text": "نوترون",
+              "correct": false
+            },
+            {
+              "text": "الکترون‌های لایه آخر",
+              "correct": false
+            },
+            {
+              "text": "پروتون",
+              "correct": true
+            },
+            {
+              "text": "تمام ذرات هسته",
+              "correct": false
+            }
+          ],
+          "explanation": "عدد اتمی برابر تعداد پروتون‌های هسته است و هویت عنصر را تعیین می‌کند."
+        },
+        {
+          "question": "سرعت نور در خلأ تقریباً چقدر است؟",
+          "answers": [
+            {
+              "text": "۳۰۰ هزار کیلومتر بر ثانیه",
+              "correct": true
+            },
+            {
+              "text": "۳۰ هزار کیلومتر بر ثانیه",
+              "correct": false
+            },
+            {
+              "text": "۳ میلیون کیلومتر بر ثانیه",
+              "correct": false
+            },
+            {
+              "text": "۱۵۰ هزار کیلومتر بر ثانیه",
+              "correct": false
+            }
+          ],
+          "explanation": "سرعت نور در خلأ تقریباً ۲۹۹٬۷۹۲ کیلومتر بر ثانیه است."
+        },
+        {
+          "question": "کدام گاز بیشترین سهم را در جو زمین دارد؟",
+          "answers": [
+            {
+              "text": "اکسیژن",
+              "correct": false
+            },
+            {
+              "text": "دی‌اکسید کربن",
+              "correct": false
+            },
+            {
+              "text": "آرگون",
+              "correct": false
+            },
+            {
+              "text": "نیتروژن",
+              "correct": true
+            }
+          ],
+          "explanation": "حدود ۷۸ درصد جو خشک زمین از نیتروژن تشکیل شده است."
+        }
+      ]
+    },
+    {
+      "id": "world-geography-pro",
+      "title": "اطلس چالش",
+      "description": "کشورها، پایتخت‌ها و شگفتی‌های جغرافیا؛ در ۵ سؤال جهان را بهتر بشناس.",
+      "category": "knowledge",
+      "icon": "🌍",
+      "duration": 3,
+      "type": "knowledge",
+      "timer": {
+        "enabled": true,
+        "seconds": 180
+      },
+      "questions": [
+        {
+          "question": "کدام کشور بیشترین تعداد منطقه زمانی رسمی را دارد؟",
+          "answers": [
+            {
+              "text": "روسیه",
+              "correct": false
+            },
+            {
+              "text": "فرانسه با سرزمین‌های فرادریایی",
+              "correct": true
+            },
+            {
+              "text": "ایالات متحده",
+              "correct": false
+            },
+            {
+              "text": "چین",
+              "correct": false
+            }
+          ],
+          "explanation": "با احتساب سرزمین‌های فرادریایی، فرانسه در مجموع بیشترین مناطق زمانی رسمی را دارد."
+        },
+        {
+          "question": "رود نیل به کدام دریا می‌ریزد؟",
+          "answers": [
+            {
+              "text": "دریای سرخ",
+              "correct": false
+            },
+            {
+              "text": "دریای مدیترانه",
+              "correct": true
+            },
+            {
+              "text": "اقیانوس هند",
+              "correct": false
+            },
+            {
+              "text": "خلیج فارس",
+              "correct": false
+            }
+          ],
+          "explanation": "نیل پس از عبور از شمال آفریقا به دلتای نیل و سپس دریای مدیترانه می‌رسد."
+        },
+        {
+          "question": "پایتخت کشور استرالیا کدام است؟",
+          "answers": [
+            {
+              "text": "سیدنی",
+              "correct": false
+            },
+            {
+              "text": "ملبورن",
+              "correct": false
+            },
+            {
+              "text": "کانبرا",
+              "correct": true
+            },
+            {
+              "text": "پرت",
+              "correct": false
+            }
+          ],
+          "explanation": "کانبرا پایتخت استرالیاست؛ سیدنی و ملبورن شهرهای بزرگ‌تر و شناخته‌شده‌تری هستند."
+        },
+        {
+          "question": "کدام رشته‌کوه مرز طبیعی مهمی میان فرانسه و اسپانیا ایجاد می‌کند؟",
+          "answers": [
+            {
+              "text": "آلپ",
+              "correct": false
+            },
+            {
+              "text": "پیرنه",
+              "correct": true
+            },
+            {
+              "text": "کارپات",
+              "correct": false
+            },
+            {
+              "text": "آپنین",
+              "correct": false
+            }
+          ],
+          "explanation": "رشته‌کوه پیرنه در امتداد مرز فرانسه و اسپانیا قرار دارد."
+        },
+        {
+          "question": "بزرگ‌ترین اقیانوس زمین کدام است؟",
+          "answers": [
+            {
+              "text": "اطلس",
+              "correct": false
+            },
+            {
+              "text": "هند",
+              "correct": false
+            },
+            {
+              "text": "منجمد شمالی",
+              "correct": false
+            },
+            {
+              "text": "آرام",
+              "correct": true
+            }
+          ],
+          "explanation": "اقیانوس آرام بزرگ‌ترین و عمیق‌ترین اقیانوس زمین است."
+        }
+      ]
+    },
+    {
+      "id": "tech-frontier",
+      "title": "مرز فناوری",
+      "description": "هوش مصنوعی، اینترنت، سخت‌افزار و دنیای دیجیتال؛ دانش فناوری‌ات را بسنج.",
+      "category": "knowledge",
+      "icon": "💻",
+      "duration": 3,
+      "type": "knowledge",
+      "timer": {
+        "enabled": true,
+        "seconds": 180
+      },
+      "questions": [
+        {
+          "question": "کدام شرکت زبان برنامه‌نویسی پایتون را در ابتدا توسعه داد؟",
+          "answers": [
+            {
+              "text": "مایکروسافت",
+              "correct": false
+            },
+            {
+              "text": "گوگل",
+              "correct": false
+            },
+            {
+              "text": "مرکز تحقیقاتی CWI در هلند، به ابتکار خیدو فان روسوم",
+              "correct": true
+            },
+            {
+              "text": "IBM",
+              "correct": false
+            }
+          ],
+          "explanation": "خیدو فان روسوم توسعه پایتون را در اواخر دهه ۱۹۸۰ در مرکز CWI آغاز کرد."
+        },
+        {
+          "question": "واحد اصلی ذخیره‌سازی اطلاعات در حافظه رایانه چیست؟",
+          "answers": [
+            {
+              "text": "بیت",
+              "correct": true
+            },
+            {
+              "text": "هرتز",
+              "correct": false
+            },
+            {
+              "text": "ولت",
+              "correct": false
+            },
+            {
+              "text": "پیکسل",
+              "correct": false
+            }
+          ],
+          "explanation": "بیت کوچک‌ترین واحد اطلاعات دیجیتال است و هر بایت معمولاً ۸ بیت دارد."
+        },
+        {
+          "question": "کدام فناوری برای ثبت زنجیره‌ای و توزیع‌شده تراکنش‌ها شناخته می‌شود؟",
+          "answers": [
+            {
+              "text": "Bluetooth",
+              "correct": false
+            },
+            {
+              "text": "Blockchain",
+              "correct": true
+            },
+            {
+              "text": "NFC",
+              "correct": false
+            },
+            {
+              "text": "HDMI",
+              "correct": false
+            }
+          ],
+          "explanation": "بلاک‌چین ساختاری توزیع‌شده از بلوک‌های پیوندخورده با رمزنگاری است."
+        },
+        {
+          "question": "GPU در رایانه بیشتر برای چه کاری طراحی شده است؟",
+          "answers": [
+            {
+              "text": "پردازش موازی و گرافیکی",
+              "correct": true
+            },
+            {
+              "text": "ذخیره دائمی فایل‌ها",
+              "correct": false
+            },
+            {
+              "text": "مدیریت برق سیستم",
+              "correct": false
+            },
+            {
+              "text": "اتصال شبکه بی‌سیم",
+              "correct": false
+            }
+          ],
+          "explanation": "GPU برای انجام هم‌زمان تعداد زیادی عملیات، به‌ویژه پردازش گرافیکی، بهینه شده است."
+        },
+        {
+          "question": "کدام پروتکل نسخه امن‌تری از HTTP برای انتقال وب فراهم می‌کند؟",
+          "answers": [
+            {
+              "text": "FTP",
+              "correct": false
+            },
+            {
+              "text": "SMTP",
+              "correct": false
+            },
+            {
+              "text": "HTTPS",
+              "correct": true
+            },
+            {
+              "text": "DNS",
+              "correct": false
+            }
+          ],
+          "explanation": "HTTPS با استفاده از TLS ارتباط میان مرورگر و سرور را رمزنگاری و احراز هویت می‌کند."
+        }
+      ]
+    },
+    {
+      "id": "logic-detective",
+      "title": "پرونده کارآگاه",
+      "description": "سرنخ‌ها را کنار هم بگذار، تناقض‌ها را پیدا کن و مثل یک کارآگاه نتیجه بگیر.",
+      "category": "knowledge",
+      "icon": "🔎",
+      "duration": 3,
+      "type": "knowledge",
+      "timer": {
+        "enabled": true,
+        "seconds": 180
+      },
+      "questions": [
+        {
+          "question": "سه جعبه با برچسب سیب، پرتقال و مخلوط داریم. همه برچسب‌ها اشتباه‌اند. برای تشخیص محتویات هر سه جعبه، از کدام جعبه باید فقط یک میوه برداریم؟",
+          "answers": [
+            {
+              "text": "جعبه سیب",
+              "correct": false
+            },
+            {
+              "text": "جعبه پرتقال",
+              "correct": false
+            },
+            {
+              "text": "جعبه مخلوط",
+              "correct": true
+            },
+            {
+              "text": "فرقی ندارد",
+              "correct": false
+            }
+          ],
+          "explanation": "چون برچسب‌ها همگی غلط‌اند، جعبه «مخلوط» قطعاً مخلوط نیست. یک میوه از آن، نوع واقعی جعبه را مشخص می‌کند و دو جعبه دیگر با حذف حالت‌ها تعیین می‌شوند."
+        },
+        {
+          "question": "در مسابقه دو، از نفر دوم سبقت می‌گیری. اکنون در چه جایگاهی هستی؟",
+          "answers": [
+            {
+              "text": "اول",
+              "correct": false
+            },
+            {
+              "text": "دوم",
+              "correct": true
+            },
+            {
+              "text": "سوم",
+              "correct": false
+            },
+            {
+              "text": "بستگی به تعداد نفرات دارد",
+              "correct": false
+            }
+          ],
+          "explanation": "با سبقت از نفر دوم، جایگاه او را می‌گیری؛ پس دوم می‌شوی، نه اول."
+        },
+        {
+          "question": "پدری ۴ پسر دارد و هر پسر یک خواهر مشترک دارد. این خانواده چند فرزند دارد؟",
+          "answers": [
+            {
+              "text": "۴",
+              "correct": false
+            },
+            {
+              "text": "۵",
+              "correct": true
+            },
+            {
+              "text": "۸",
+              "correct": false
+            },
+            {
+              "text": "۹",
+              "correct": false
+            }
+          ],
+          "explanation": "چهار پسر یک خواهر مشترک دارند؛ در مجموع پنج فرزند."
+        },
+        {
+          "question": "اگر امروز دوشنبه باشد، ۱۰۰ روز دیگر چه روزی است؟",
+          "answers": [
+            {
+              "text": "سه‌شنبه",
+              "correct": false
+            },
+            {
+              "text": "چهارشنبه",
+              "correct": true
+            },
+            {
+              "text": "پنجشنبه",
+              "correct": false
+            },
+            {
+              "text": "جمعه",
+              "correct": false
+            }
+          ],
+          "explanation": "۱۰۰ باقیمانده تقسیم بر ۷ برابر ۲ است؛ دو روز بعد از دوشنبه، چهارشنبه می‌شود."
+        },
+        {
+          "question": "در یک اتاق تاریک، شمع، چراغ نفتی و بخاری داری و فقط یک کبریت. اول چه چیزی را روشن می‌کنی؟",
+          "answers": [
+            {
+              "text": "شمع",
+              "correct": false
+            },
+            {
+              "text": "چراغ نفتی",
+              "correct": false
+            },
+            {
+              "text": "بخاری",
+              "correct": false
+            },
+            {
+              "text": "کبریت",
+              "correct": true
+            }
+          ],
+          "explanation": "پیش از روشن کردن هر وسیله، باید خود کبریت را روشن کنی."
+        }
+      ]
     }
   ]
 }
