@@ -1,6 +1,6 @@
 (() => {
  const root=document.getElementById('game-root'); if(!root)return;
- const id=new URLSearchParams(location.search).get('id');
+ const id=new URLSearchParams(location.search).get('id') || root.dataset.gameId;
  let game=null,index=0,answers=[],selected=null;
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const titleFor=()=>game?.title||'بازی چی میشه؟';
