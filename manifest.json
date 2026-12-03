@@ -1,0 +1,11 @@
+{
+  "name": "چی میشه؟",
+  "short_name": "چی میشه",
+  "lang": "fa-IR",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111522",
+  "theme_color": "#111522",
+  "description": "بازی کن، کشف کن، به چالش بکش!"
+}
