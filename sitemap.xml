@@ -1,10 +1,3 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://chimishe.ir/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://chimishe.ir/pages/games/risk-style/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chimishe.ir/pages/games/curious-facts/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chimishe.ir/pages/games/brain-quick/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chimishe.ir/pages/games/hard-choice/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chimishe.ir/about.html</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://chimishe.ir/contact.html</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
-</urlset>
+<!-- Production URLs will be added after the domain is confirmed. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"></urlset>
