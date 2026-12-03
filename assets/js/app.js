@@ -30,7 +30,7 @@
   if (!grid) return;
   let items = [];
   let active = 'all';
-  const labels = {quiz:'آزمون',knowledge:'دانستنی',poll:'انتخاب سخت',challenge:'چالش مهارتی'};
+  const labels = {quiz:'آزمون',knowledge:'دانستنی',poll:'انتخاب سخت',challenge:'چالش مهارتی',history:'تاریخ و نبردها'};
   const iconUrls = {
     'risk-style':'https://img.icons8.com/ios/100/theatre-mask.png',
     'curious-facts':'https://img.icons8.com/ios/100/brain.png',
@@ -43,7 +43,16 @@
     'logic-detective':'https://img.icons8.com/ios/100/search--v1.png',
     'reaction-test':'https://img.icons8.com/ios/100/lightning-bolt.png',
     'memory-sequence':'https://img.icons8.com/ios/100/brain.png',
-    'math-sprint':'https://img.icons8.com/ios/100/calculator.png'
+    'math-sprint':'https://img.icons8.com/ios/100/calculator.png',
+    'wwi-origins':'https://img.icons8.com/ios/100/world-war-i.png',
+    'wwi-endgame':'https://img.icons8.com/ios/100/peace.png',
+    'wwii-europe':'https://img.icons8.com/ios/100/tank.png',
+    'wwii-pacific':'https://img.icons8.com/ios/100/battleship.png',
+    'vietnam-war':'https://img.icons8.com/ios/100/helicopter.png',
+    'greco-persian-wars':'https://img.icons8.com/ios/100/greek-pillar.png',
+    'iran-ancient-battles':'https://img.icons8.com/ios/100/shield.png',
+    'iran-medieval-battles':'https://img.icons8.com/ios/100/sword.png',
+    'iran-modern-wars':'https://img.icons8.com/ios/100/iran.png'
   };
   const dateKey = date => [date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');
   const yesterdayKey = () => { const date = new Date(); date.setDate(date.getDate()-1); return dateKey(date); };
@@ -102,7 +111,7 @@
     active = button.dataset.filter;
     render();
   }));
-  fetch('/data/games.json?v=20261204-games2').then(response => {
+  fetch('/data/games.json?v=20261204-history').then(response => {
     if (!response.ok) throw new Error('content');
     return response.json();
   }).then(data => {
